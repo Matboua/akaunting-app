@@ -1,0 +1,24 @@
+# Ignore version control
+.git
+.gitignore
+
+# Ignore local environment files
+.env
+.env.local
+
+# Ignore log files and runtime data
+storage/logs/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+
+# Ignore OS and IDE files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Ignore any README/docs (optional)
+README.md
+docs/
